@@ -2,4 +2,4 @@
 
 "MAPLE: Unlabeled Multivariate Time-series Analysis Framework for Multi-device Pattern Discovery in Large-scale HVAC Environments" 
 
-This is the code repository of the above paper under review.
+This is the code/dataset repository of the above paper under review.
