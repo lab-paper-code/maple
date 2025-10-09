@@ -10,7 +10,7 @@ This is the code/dataset repository of the above paper under review.
 ## 🚀 How to Run
 
 > ⚠️ **Note:**  
-> The current dataset is an **interpolation dataset**, so you can start directly from  
+> The current dataset is an **interpolated dataset**, so you can start directly from  
 > **(`step2_cluster_label_sequence_generation.py`)** within `main.py`.  
 > Step 1 (feature selection) is already reflected in the current data.
 
