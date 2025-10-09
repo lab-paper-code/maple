@@ -4,7 +4,7 @@ from CODE.step2_cluster_label_sequence_generation import overview_point_level_cl
 from CODE.step3_segmenting_and_pseudo_labeling import segment_and_pseudo_label
 from CODE.step4_classification import evaluate_dl_ml_models
 
-DATA_PATH = 'Dataset/dataset.parquet'
+DATA_PATH = 'Dataset/HVAC_data.parquet'
 df = pd.read_parquet(DATA_PATH, engine='fastparquet')
 
 # =====================================================
